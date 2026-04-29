@@ -1,0 +1,15 @@
+../Core/Src/main.c:100:6:LEDs_Off	1
+../Core/Src/main.c:105:6:LED_Set	1
+../Core/Src/main.c:111:6:CS43L22_WriteRegister	1
+../Core/Src/main.c:121:6:CS43L22_Init	1
+../Core/Src/main.c:155:6:CS43L22_Beep	2
+../Core/Src/main.c:184:6:CS43L22_BeepWithLed	1
+../Core/Src/main.c:191:6:PlayMelodyOnce	2
+../Core/Src/main.c:230:6:PlayMelodyThreeTimes	2
+../Core/Src/main.c:247:5:main	2
+../Core/Src/main.c:302:6:SystemClock_Config	3
+../Core/Src/main.c:353:13:MX_I2C1_Init	2
+../Core/Src/main.c:387:13:MX_I2S3_Init	2
+../Core/Src/main.c:419:13:MX_DMA_Init	1
+../Core/Src/main.c:437:13:MX_GPIO_Init	1
+../Core/Src/main.c:476:6:Error_Handler	1
